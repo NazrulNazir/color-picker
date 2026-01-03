@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Syne:wght@400..800&display=swap');
+* {
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-aira {
+    /* background-color: pink; */
+    max-width: 475px;
+    min-width: 400px;
+    /* padding: 20px; */
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+.main-aira .wraper-aria {
+    background-color: rgb(251, 202, 210);
+    height: 130px;
+    border-radius: 8px 8px 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+#color-picker {
+    padding: 8px 16px;
+    background-color: #c2206b;
+    color: #fff;
+    border: none;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#color-picker:hover {
+    background-color: #dc076a;
+}
+.header-aria {
+    display: flex;
+    justify-content:space-between;
+    margin: 20px 0;
+    font-size: 18px;
+    padding: 0 20px;
+}
+.header-aria span {
+    color:#EA2027;
+    cursor: pointer;
+    font-size: 18px;
+}
+#colors-aria {
+    /* display: flex; */
+    /* gap: 15px; */
+    padding: 0 20px;
+    margin-bottom: 20px;
+}
+ul li {
+    list-style-type: none;
+    font-size: 17px;
+    display: inline-block;
+    margin-right: 15px;
+}
+ul li .color-div {
+    width: 16px;
+    height: 16px;
+    background-color: rgb(6, 137, 23);
+    color: red;
+    display: inline-block;
+    border: 1px solid lightgray;
+    border-radius: 3px;
+}

@@ -1,0 +1,11 @@
+{
+    "manifest_version": 3,
+    "name": "Pic Color",
+    "description": "A color picker tool to pic color from any website",
+    "version": "1.0",
+    "author": "Nazrul Nazir",
+    "action": {
+      "default_popup": "index.html",
+      "default_icon": "color-picker.png"
+    }
+  }
